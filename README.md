@@ -1,46 +1,42 @@
-# Awesome-Digital-Experience-UX-Analytics
+![Awesome Digital Experience & UX Analytics](assets/banner.svg)
 
-## Top Digital Experience & UX Analytics Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Experience-UX-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Digital-Experience-UX-Analytics?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Digital-Experience-UX-Analytics/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# ✨ Awesome Digital Experience & UX Analytics
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Product & UX Analytics, Behavioral Heatmaps, Session Replay, User Journey Funnels, Cohort Retention & In-App User Feedback*  
+> **The definitive curated directory of SaaS platforms and open-source GitHub projects for Digital Experience Analytics (DXI), UX Analytics, Session Replay, Behavioral Heatmaps, Product Analytics, Conversion Funnels, Cohort Retention, and In-App User Feedback.**
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Digital Experience & UX Analytics**. These tools help product managers, UX researchers, growth analysts, and frontend engineers understand user behavior through click/scroll heatmaps, DOM session replays, conversion funnels, retention cohorts, frustration signals (rage clicks, dead clicks), in-app micro-surveys, and privacy-first web/mobile event telemetry.
 
+**Contributions welcome!** Open a PR to add or update entries. Keep descriptions factual and link to official sites or repositories.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Digital Experience & UX Analytics**. These tools help product managers, UX researchers, and frontend engineers understand user behavior through click/scroll heatmaps, DOM session replays, conversion funnels, retention cohorts, frustration signals (rage clicks, dead clicks), in-app micro-surveys, and privacy-first web/mobile event telemetry.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#%EF%B8%8F-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-**Examples** include Oracle User Experience Analytics, FullStory, Contentsquare, Hotjar, Mixpanel, Amplitude, Heap, Quantum Metric, Glassbox, and Pendo (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Digital Experience & UX Analytics** market (encompassing Digital Experience Intelligence, Product Analytics, and Session Replay) is estimated at **$14B–$18B+ annually in 2026** and continues to grow at a double-digit CAGR driven by AI-assisted journey analysis, privacy-first telemetry, and mobile/web conversion optimization. The sector is **moderately fragmented** rather than winner-take-all: enterprise suites (such as Oracle, Contentsquare, Amplitude, and Pendo) compete alongside specialized mid-market platforms and a rapidly expanding open-source self-hosted ecosystem (led by PostHog, Umami, and Plausible).
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, privacy-first product analytics, session replay, behavioral heatmaps, cookie-less web telemetry, and in-app UX surveys — ideal for product engineers, UX designers, growth analysts, and privacy-conscious organizations.
+---
 
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,142 +51,109 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Quantum Metric](https://quantummetric.com)** | Continuous product design platform quantifying UX friction, UI errors, and page latency in terms of customer conversion impact with automated session replay. | ~$25,000/year (estimated entry for targeted deployments; average enterprise ACV $100K–$280K+/year) | No permanent free tier; sales-led custom pilot / proof-of-concept (PoC) only (duration and session limits negotiated per contract) | $1.0B valuation ($100M+ ARR) |
 | **[Glassbox](https://glassbox.com)** | Enterprise digital experience intelligence suite capturing web and native mobile gestures, struggle patterns, and customer journey analytics for regulated industries. | ~$200,000+/year (median annual contract value; Production Operation starts ~2M sessions/mo) | No permanent free tier; sales-led custom proof-of-concept (PoC) only (duration and session limits negotiated per contract) | Private (tens of millions in VC funding; ~$200K+ median ACV) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub Repo stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Open-source BI and data exploration suite widely paired with Snowplow or RudderStack clickstream tables for custom UX cohort and funnel dashboards.
 
-
-- **[PostHog](https://github.com)**  
-
+- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub Repo stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
   Flagship all-in-one open-source product and UX analytics suite combining autocapture event tracking, session replay, click/scroll heatmaps, funnels, retention cohorts, feature flags, and surveys.
 
-
-
-- **[OpenReplay](https://github.com)**  
-
-  Self-hosted, open-source session replay and UX debugging platform featuring DOM playback, click/scroll heatmaps, user journey funnels, DevTools inspection, and strict PII masking.
-
-
-
-- **[Matomo](https://github.com)**  
-
-  Leading self-hosted, privacy-compliant open-source web and UX analytics platform offering user flow transitions, conversion goals, form analytics, and heatmap/session extensions.
-
-
-
-- **[Countly (Community Edition)](https://github.com)**  
-
-  Open-source web, mobile, and desktop product analytics platform delivering user profiles, retention cohorts, funnel visualization, crash analytics, and custom event tracking.
-
-
-
-- **[Microsoft Clarity Core SDK (`clarity-js`)](https://github.com)**  
-
-  Open-source client-side behavioral analytics engine capturing DOM mutations, pointer/scroll heatmaps, and rage-click/dead-click frustration signals with minimal performance overhead.
-
-
-
-- **[rrweb (Record and Replay the Web)](https://github.com)**  
-
-  Foundational open-source JavaScript library for recording and replaying DOM interactions with pixel accuracy, serving as the core engine behind modern UX session replay tools.
-
-
-
-- **[Highlight.io](https://github.com)**  
-
-  Open-source, full-stack monitoring and UX observability platform unifying session replay, console/network inspection, error monitoring, and user session timelines.
-
-
-
-- **[Plausible Analytics](https://github.com)**  
-
-  Lightweight (<1KB script), cookie-free, open-source web analytics platform built with Elixir and ClickHouse for fast, GDPR-compliant pageview, goal, and funnel analytics.
-
-
-
-- **[Umami](https://github.com)**  
-
+- **[Umami](https://github.com/umami-software/umami)** [![GitHub Repo stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers)  
   Simple, fast, privacy-focused open-source web and product analytics platform providing real-time user journeys, retention reports, funnels, and custom event tracking.
 
+- **[Plausible Analytics](https://github.com/plausible/analytics)** [![GitHub Repo stars](https://img.shields.io/github/stars/plausible/analytics?style=social&color=white)](https://github.com/plausible/analytics/stargazers)  
+  Lightweight (<1KB script), cookie-free, open-source web analytics platform built with Elixir and ClickHouse for fast, GDPR-compliant pageview, goal, and funnel analytics.
 
+- **[Driver.js](https://github.com/kamranahmedse/driver.js)** [![GitHub Repo stars](https://img.shields.io/github/stars/kamranahmedse/driver.js?style=social&color=white)](https://github.com/kamranahmedse/driver.js/stargazers)  
+  Lightweight, zero-dependency open-source library for highlighting UI elements, creating feature introductions, and guiding user focus.
 
-- **[Formbricks](https://github.com)**  
+- **[Intro.js](https://github.com/usablica/intro.js)** [![GitHub Repo stars](https://img.shields.io/github/stars/usablica/intro.js?style=social&color=white)](https://github.com/usablica/intro.js/stargazers)  
+  Classic open-source step-by-step user onboarding and product tour library for guiding users through new UX flows and features.
 
-  Open-source experience management and micro-survey platform enabling product teams to trigger targeted in-app UX surveys, NPS polls, and user feedback widgets without coding.
+- **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub Repo stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers)  
+  Leading self-hosted, privacy-compliant open-source web and UX analytics platform offering user flow transitions, conversion goals, form analytics, and heatmap/session extensions.
 
+- **[rrweb (Record and Replay the Web)](https://github.com/rrweb-io/rrweb)** [![GitHub Repo stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=social&color=white)](https://github.com/rrweb-io/rrweb/stargazers)  
+  Foundational open-source JavaScript library for recording and replaying DOM interactions with pixel accuracy, serving as the core engine behind modern UX session replay tools.
 
-
-- **[GrowthBook](https://github.com)**  
-
-  Open-source feature flagging and A/B experimentation platform connecting directly to your existing data warehouse to measure UX changes and statistical lift.
-
-
-
-- **[Unleash](https://github.com)**  
-
+- **[Unleash](https://github.com/Unleash/unleash)** [![GitHub Repo stars](https://img.shields.io/github/stars/Unleash/unleash?style=social&color=white)](https://github.com/Unleash/unleash/stargazers)  
   Enterprise open-source feature management platform enabling gradual UX rollouts, user cohort targeting, and controlled product experiments.
 
+- **[Shepherd.js](https://github.com/shepherd-pro/shepherd)** [![GitHub Repo stars](https://img.shields.io/github/stars/shepherd-pro/shepherd?style=social&color=white)](https://github.com/shepherd-pro/shepherd/stargazers)  
+  Popular open-source JavaScript library for building interactive in-app product tours and user onboarding walkthroughs (an open alternative to Pendo guides).
 
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub Repo stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source experience management and micro-survey platform enabling product teams to trigger targeted in-app UX surveys, NPS polls, and user feedback widgets without coding.
 
-- **[Aptabase](https://github.com)**  
+- **[OpenReplay](https://github.com/openreplay/openreplay)** [![GitHub Repo stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social&color=white)](https://github.com/openreplay/openreplay/stargazers)  
+  Self-hosted, open-source session replay and UX debugging platform featuring DOM playback, click/scroll heatmaps, user journey funnels, DevTools inspection, and strict PII masking.
 
-  Open-source, privacy-first product analytics SDK and self-hosted backend built specifically for mobile and desktop apps (Swift, Kotlin, Flutter, React Native, Tauri, Electron).
+- **[HyperDX](https://github.com/hyperdxio/hyperdx)** [![GitHub Repo stars](https://img.shields.io/github/stars/hyperdxio/hyperdx?style=social&color=white)](https://github.com/hyperdxio/hyperdx/stargazers)  
+  Open-source observability workspace built on ClickHouse correlating browser session replays directly with user actions and backend API traces.
 
+- **[Highlight.io](https://github.com/highlight/highlight)** [![GitHub Repo stars](https://img.shields.io/github/stars/highlight/highlight?style=social&color=white)](https://github.com/highlight/highlight/stargazers)  
+  Open-source, full-stack monitoring and UX observability platform unifying session replay, console/network inspection, error monitoring, and user session timelines.
 
+- **[GrowthBook](https://github.com/growthbook/growthbook)** [![GitHub Repo stars](https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white)](https://github.com/growthbook/growthbook/stargazers)  
+  Open-source feature flagging and A/B experimentation platform connecting directly to your existing data warehouse to measure UX changes and statistical lift.
 
-- **[Swetrix](https://github.com)**  
-
-  Open-source, cookie-less web and UX analytics platform featuring custom event funnels, user flow breakdowns, session tracking, and page performance metrics.
-
-
-
-- **[Ackee](https://github.com)**  
-
-  Self-hosted, Node.js-based open-source analytics tool designed for privacy-conscious UX tracking of page views, referrers, durations, and custom UI events.
-
-
-
-- **[Offen Fair Web Analytics](https://github.com)**  
-
-  Open-source, self-hosted web analytics platform engineered around transparent, user-consented UX data collection where end users can inspect and delete their own usage records.
-
-
-
-- **[RudderStack (Open-Source CDP)](https://github.com)**  
-
-  Warehouse-first open-source Customer Data Platform (CDP) for capturing behavioral clickstream events across web/mobile SDKs and routing them cleanly to warehouses and analytics tools.
-
-
-
-- **[Snowplow](https://github.com)**  
-
-  Enterprise-grade open-source behavioral data creation platform generating rich, schema-validated clickstream and UX interaction events directly into Snowflake, BigQuery, or ClickHouse.
-
-
-
-- **[Jitsu](https://github.com)**  
-
-  Open-source real-time event ingestion and behavioral tracking platform offering drop-in Segment-compatible SDKs and automated warehouse syncing.
-
-
-
-- **[OpenPanel](https://github.com)**  
-
+- **[OpenPanel](https://github.com/Openpanel-dev/openpanel)** [![GitHub Repo stars](https://img.shields.io/github/stars/Openpanel-dev/openpanel?style=social&color=white)](https://github.com/Openpanel-dev/openpanel/stargazers)  
   Modern open-source product analytics platform combining Mixpanel-style event funnels and user profiles with Plausible-style real-time simplicity.
 
+- **[Snowplow](https://github.com/snowplow/snowplow)** [![GitHub Repo stars](https://img.shields.io/github/stars/snowplow/snowplow?style=social&color=white)](https://github.com/snowplow/snowplow/stargazers)  
+  Enterprise-grade open-source behavioral data creation platform generating rich, schema-validated clickstream and UX interaction events directly into Snowflake, BigQuery, or ClickHouse.
 
+- **[GoatCounter](https://github.com/arp242/goatcounter)** [![GitHub Repo stars](https://img.shields.io/github/stars/arp242/goatcounter?style=social&color=white)](https://github.com/arp242/goatcounter/stargazers)  
+  Minimalist, privacy-friendly open-source web analytics platform written in Go offering clean UI dashboards without invasive tracking.
 
-### Additional Strong Open-Source Options
+- **[Countly (Community Edition)](https://github.com/Countly/countly-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/Countly/countly-server?style=social&color=white)](https://github.com/Countly/countly-server/stargazers)  
+  Open-source web, mobile, and desktop product analytics platform delivering user profiles, retention cohorts, funnel visualization, crash analytics, and custom event tracking.
 
+- **[Jitsu](https://github.com/jitsucom/jitsu)** [![GitHub Repo stars](https://img.shields.io/github/stars/jitsucom/jitsu?style=social&color=white)](https://github.com/jitsucom/jitsu/stargazers)  
+  Open-source real-time event ingestion and behavioral tracking platform offering drop-in Segment-compatible SDKs and automated warehouse syncing.
 
+- **[Ackee](https://github.com/electerious/Ackee)** [![GitHub Repo stars](https://img.shields.io/github/stars/electerious/Ackee?style=social&color=white)](https://github.com/electerious/Ackee/stargazers)  
+  Self-hosted, Node.js-based open-source analytics tool designed for privacy-conscious UX tracking of page views, referrers, durations, and custom UI events.
 
-- **[Shepherd.js](https://github.com)** — Popular open-source JavaScript library for building interactive in-app product tours and user onboarding walkthroughs (an open alternative to Pendo guides).
+- **[RudderStack (Open-Source CDP)](https://github.com/rudderlabs/rudder-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
+  Warehouse-first open-source Customer Data Platform (CDP) for capturing behavioral clickstream events across web/mobile SDKs and routing them cleanly to warehouses and analytics tools.
 
-- **[Driver.js](https://github.com)** — Lightweight, zero-dependency open-source library for highlighting UI elements, creating feature introductions, and guiding user focus.
+- **[Shynet](https://github.com/milesmcc/shynet)** [![GitHub Repo stars](https://img.shields.io/github/stars/milesmcc/shynet?style=social&color=white)](https://github.com/milesmcc/shynet/stargazers)  
+  Modern, privacy-friendly, and detailed web analytics platform that works without cookies or JavaScript.
 
-- **[GoatCounter](https://github.com)** — Minimalist, privacy-friendly open-source web analytics platform written in Go offering clean UI dashboards without invasive tracking.
+- **[Microsoft Clarity Core SDK (`clarity-js`)](https://github.com/microsoft/clarity)** [![GitHub Repo stars](https://img.shields.io/github/stars/microsoft/clarity?style=social&color=white)](https://github.com/microsoft/clarity/stargazers)  
+  Open-source client-side behavioral analytics engine capturing DOM mutations, pointer/scroll heatmaps, and rage-click/dead-click frustration signals with minimal performance overhead.
 
-- **[HyperDX](https://github.com)** — Open-source observability workspace built on ClickHouse correlating browser session replays directly with user actions and backend API traces.
+- **[Aptabase](https://github.com/aptabase/aptabase)** [![GitHub Repo stars](https://img.shields.io/github/stars/aptabase/aptabase?style=social&color=white)](https://github.com/aptabase/aptabase/stargazers)  
+  Open-source, privacy-first product analytics SDK and self-hosted backend built specifically for mobile and desktop apps (Swift, Kotlin, Flutter, React Native, Tauri, Electron).
 
-- **[Apache Superset](https://github.com)** — Open-source BI and data exploration suite widely paired with Snowplow or RudderStack clickstream tables for custom UX cohort and funnel dashboards.
+- **[Litlyx](https://github.com/Litlyx/litlyx)** [![GitHub Repo stars](https://img.shields.io/github/stars/Litlyx/litlyx?style=social&color=white)](https://github.com/Litlyx/litlyx/stargazers)  
+  Lightweight, developer-friendly open-source analytics platform with AI-assisted insights, custom events, and real-time dashboards.
+
+- **[Swetrix](https://github.com/Swetrix/swetrix-api)** [![GitHub Repo stars](https://img.shields.io/github/stars/Swetrix/swetrix-api?style=social&color=white)](https://github.com/Swetrix/swetrix-api/stargazers)  
+  Open-source, cookie-less web and UX analytics platform featuring custom event funnels, user flow breakdowns, session tracking, and page performance metrics.
+
+- **[Offen Fair Web Analytics](https://github.com/offen/offen)** [![GitHub Repo stars](https://img.shields.io/github/stars/offen/offen?style=social&color=white)](https://github.com/offen/offen/stargazers)  
+  Open-source, self-hosted web analytics platform engineered around transparent, user-consented UX data collection where end users can inspect and delete their own usage records.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Digital-Experience-UX-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Digital-Experience-UX-Analytics&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Digital Experience & UX Analytics**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your product, UX, and engineering teams
+
+You can also support my open-source work by buying me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕.

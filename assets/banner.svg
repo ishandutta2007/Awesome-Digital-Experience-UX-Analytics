@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Digital Experience and UX Analytics Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (Background Layer) -->
+  <circle cx="180" cy="80" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="180;240;180" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="240" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;960;1020" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow / Telemetry Curve (Background Layer) -->
+  <path d="M 40 270 Q 250 220 460 255 T 880 235 T 1160 250" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always on Top) -->
+  <g transform="translate(60, 105)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Digital Experience &amp; UX Analytics
+    </text>
+    <rect x="0" y="18" width="140" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="0" y="54" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Session Replay, Heatmaps &amp; Product Analytics
+    </text>
+  </g>
+
+  <!-- Feature Pills (Bottom Foreground) -->
+  <g transform="translate(60, 215)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="135" height="32" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="67.5" y="20" text-anchor="middle" fill="#e0f2fe">Session Replay</text>
+
+    <rect x="150" y="0" width="150" height="32" rx="16" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+    <text x="225" y="20" text-anchor="middle" fill="#e0e7ff">Click Heatmaps</text>
+
+    <rect x="315" y="0" width="160" height="32" rx="16" fill="#1e293b" stroke="#c084fc" stroke-opacity="0.5"/>
+    <text x="395" y="20" text-anchor="middle" fill="#f3e8ff">Product Analytics</text>
+
+    <rect x="490" y="0" width="155" height="32" rx="16" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="567.5" y="20" text-anchor="middle" fill="#d1fae5">In-App Feedback</text>
+  </g>
+</svg>
